@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalle del Producto — Catálogo Premium</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=10" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner navbar-centered">
+      <div class="store-banner-title">
+        <span id="storeBannerText">NUESTRO CATÁLOGO PREMIUM</span>
+        <svg class="meta-verified-icon" width="24" height="24" viewBox="0 0 24 24" aria-label="Verificado" role="img">
+          <path fill="#1877F2" d="M12 1.5l2.47 1.66 2.94-.37 1.28 2.68 2.68 1.28-.37 2.94L22.5 12l-1.5 2.31.37 2.94-2.68 1.28-1.28 2.68-2.94-.37L12 22.5l-2.47-1.66-2.94.37-1.28-2.68-2.68-1.28.37-2.94L1.5 12l1.5-2.31-.37-2.94 2.68-1.28 1.28-2.68 2.94.37L12 1.5z"/>
+          <path fill="#ffffff" d="M10.4 15.6l-3.2-3.2 1.4-1.4 1.8 1.8 4.9-4.9 1.4 1.4-6.3 6.3z"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" style="padding-top:28px;">
+    <div class="container">
+      <a href="index.html" class="btn btn-ghost btn-sm" style="text-decoration:none;margin-bottom:22px;">
+        ← Volver al Catálogo
+      </a>
+
+      <!-- Vista individual del producto -->
+      <div id="productDetailRoot" class="product-detail-layout">
+        <!-- Renderizado dinámico -->
+      </div>
+
+      <!-- Sección de Embudo / Productos Unidos (si el producto tiene un embudo en Admin) -->
+      <div id="productFunnelSection" class="product-funnel-block hidden">
+        <!-- Renderizado dinámico estilo Systeme.io -->
+      </div>
+    </div>
+  </main>
+
+  <!-- MODAL FLOTANTE DE COMPRA Y MEDIOS DE PAGO -->
+  <div id="checkoutModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="checkout-panel">
+      <div class="modal-header">
+        <div>
+          <span class="pill" style="margin-bottom:6px;">Checkout Seguro</span>
+          <h2 id="checkoutItemTitle" style="margin-top:4px;font-size:1.25rem;">Producto</h2>
+          <p class="modal-sub" id="checkoutItemPrice">Total a pagar</p>
+        </div>
+        <button id="closeCheckoutBtn" class="icon-btn" aria-label="Cerrar">✕</button>
+      </div>
+
+      <div class="checkout-body">
+        <p class="checkout-label">Elige tu medio de pago preferido:</p>
+        <div class="payment-methods-tabs" id="paymentMethodsTabs">
+          <button type="button" class="pay-method-btn active" data-method="yape">
+            <span class="pay-method-icon" aria-hidden="true">
+              <img src="./assets/logos/yape-plin.jpg" alt="Yape / Plin" />
+            </span>
+            <span>
+              <strong>Yape / Plin</strong>
+              <small>Perú (S/)</small>
+            </span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="binance">
+            <span class="pay-method-icon" aria-hidden="true">
+              <img src="./assets/logos/binance.svg" alt="Binance" />
+            </span>
+            <span>
+              <strong>Binance</strong>
+              <small>USDT / USD</small>
+            </span>
+          </button>
+          <button type="button" class="pay-method-btn" data-method="paypal">
+            <span class="pay-method-icon" aria-hidden="true">
+              <img src="./assets/logos/paypal.svg" alt="PayPal" />
+            </span>
+            <span>
+              <strong>PayPal</strong>
+              <small>USD ($)</small>
+            </span>
+          </button>
+        </div>
+
+        <div class="payment-details-card" id="paymentDetailsCard"></div>
+
+        <div class="whatsapp-step-note">
+          <strong>⚡ Paso final para tu entrega:</strong> Después de realizar tu pago, envía tu captura por WhatsApp para activar y entregar tu producto al instante.
+        </div>
+
+        <button id="sendReceiptBtn" class="btn btn-whatsapp">
+          <span class="wa-icon-badge" aria-hidden="true">
+            <img src="./assets/logos/whatsapp.png" alt="WhatsApp" />
+          </span>
+          <span>Enviar captura de pago por WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="livePurchaseToast" class="live-purchase-toast hidden" role="status" aria-live="polite"></div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js?v=10"></script>
+</body>
+</html>

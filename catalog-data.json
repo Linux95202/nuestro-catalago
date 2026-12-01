@@ -1,0 +1,758 @@
+{
+  "syncedAt": "2026-11-25T22:52:33.642Z",
+  "baseCurrency": "PEN",
+  "categories": [
+    "Streaming",
+    "Inteligencia Artificial",
+    "Música",
+    "Edicion De Video",
+    "Licencias Permanentes"
+  ],
+  "products": [
+    {
+      "id": "447939d8-503f-48a0-805b-c259843661a5",
+      "name": "APPLE TV - 1 MES",
+      "category": "Streaming",
+      "price": 65,
+      "promoPrice": 16,
+      "badge": "-75% OFF",
+      "featured": false,
+      "stock": 7,
+      "features": [
+        "FULL HD 4K",
+        "PERFIL PRIVADO",
+        "1 DISPOSITIVO",
+        "SE ENTREGA CORREO Y CONTRASEÑA"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjFvuRppRJTyUU5YVu5gSxB29bG-pAFG53rJyt9AO0V6zkl6P_V0vg8kMnXpd5moRRaxW9JBhXcf3JCanvSirQhnbYBJ8gJpznkLwXuNJZM8JSOtQjD1PcXhbfKuy_hNsfdKHOXEWYJNinn08ShbXDq78PnIDc3rJ5xu4P7Vstw4uYk3kkAnyrybAvUT_U",
+      "desc": "FULL HD 4K • PERFIL PRIVADO • 1 DISPOSITIVO"
+    },
+    {
+      "id": "84697f47-5c5d-4f11-8e72-8330121bb0ab",
+      "name": "Crunchyroll®  MEGA FAN -  1 MES",
+      "category": "Streaming",
+      "price": 25,
+      "promoPrice": 8,
+      "badge": "-68% OFF",
+      "featured": false,
+      "stock": 5,
+      "features": [
+        "FULL HD 4K",
+        "PERFIL PRIVADO",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjZHyYRIg3b91voAyX4FAqX-3y6LImthqmmEKTUNI8hhe_ZWU5MTnaYr3Tcqcx4JHlPq32eD02yRN_Q8g3hZMWK2gzKGWTKV8idKAbieNpDm4t4B0kI3VezIJRN-fbSrJUwE_R9rt7XSHwQG2sMEOfSxRtbOD4ympuCAv8dVK9HHNO7Y-5ab0A69a-Hx2w",
+      "desc": "FULL HD 4K • PERFIL PRIVADO • SE ENTREGA CORREO Y CONTRASEÑA"
+    },
+    {
+      "id": "43379caf-eccb-46ff-b061-5a0a7836206b",
+      "name": "PARAMOUN PREMIUN PLUS - 1 MES",
+      "category": "Streaming",
+      "price": 25,
+      "promoPrice": 7,
+      "badge": "-72% OFF",
+      "featured": false,
+      "stock": 7,
+      "features": [
+        "FULL HD 4K",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "PERFIL PRIVADO",
+        "1 DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh6vnBeNhJc_JyoTOB9Rawr1i5017AX_cMpQ-f6Rr6BxOCmOGxo6h9NpsW0XTUzCQnFhkH1DBh8H18deQ_Jmtemz7yiDUQqgVvg5Sxs5ig2WD0tkGDldvE0v28yAJa2qs0HblxOUwwK1ZdJpFjURL0I9niOS1t9V-U6Z-NS2julq8aKJzqNZzHFMUWia8M",
+      "desc": "FULL HD 4K • SE ENTREGA CORREO Y CONTRASEÑA • PERFIL PRIVADO"
+    },
+    {
+      "id": "3400bb6f-9fe7-4adf-8a1c-6f449dc477bb",
+      "name": "CAPCUT PRO - MOVIL - 1 MES",
+      "category": "Edicion De Video",
+      "price": 38,
+      "promoPrice": 16,
+      "badge": "-58% OFF",
+      "featured": false,
+      "stock": 9,
+      "features": [
+        "CAPCUT PRO - TODAS SUS FUNCIONES ACTIVAS",
+        "CUENTA PRIVADA",
+        "1 DISPOSITIVO",
+        "SE ENTREGA CORREO Y CONTRASEÑA"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiLhGd1tn0875WVoIZS9qQsMSbolegntRGC7CO5EcQsgeuTCKTI8TQrx0i-EPk1fx1tlNcVzdEDgumbktjSw7AAjf0Jfmqc5p0ftaCadjeE8z-qLDpUOSVFkTAWY8eGkzbbPN-5oVgEJ2RA2eSN_CRhfNedaZR_CbjGXxK69TVOt-NYDgf6Wc4i6qU_vcQ",
+      "desc": "CAPCUT PRO - TODAS SUS FUNCIONES ACTIVAS • CUENTA PRIVADA • 1 DISPOSITIVO"
+    },
+    {
+      "id": "77a8249a-82ad-4cc6-9b4a-abcaf1a7ed1a",
+      "name": "SUPER GROK  - 1 MES",
+      "category": "Inteligencia Artificial",
+      "price": 90,
+      "promoPrice": 18,
+      "badge": "-80% OFF",
+      "featured": false,
+      "stock": 996,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO",
+        "COMPARTIDO CON 3 USUARIOS"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiDpFe-ops_1nnLJ6tKP7WMuGw6livTAaan9LJp9zoJjkk7rGQBgLMImxteYaP8pRmpxh3nahQLyv41Zz_ILaL5B76SZyvwSypEfVZX5Gd8EGQL8lB4b7gr8Lnu8kewuQJUzpISeUXhxEd150PD4mif4fJaieAuh4LAcaTRqkHxpQ48OS5SPStPQ3RLeQQ",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • 1 DISPOSITIVO • COMPARTIDO CON 3 USUARIOS"
+    },
+    {
+      "id": "56637dcf-71d0-4143-a497-1a245610f90c",
+      "name": "CHATGPT PLUS MENSUAL",
+      "category": "Inteligencia Artificial",
+      "price": 80,
+      "promoPrice": 20,
+      "badge": "-75% OFF",
+      "featured": true,
+      "stock": 999,
+      "features": [
+        "CHATGPT PLUS",
+        "MODELO DE INVESTIGACION AVANZADA",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "PC - LAPTOP - MOVL (1 ACCESO)"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEhIsX69Lg0LGsuSYwl_R0C7iT6xhOXkbwLx10dVp-lbogJlKbIb2_owz0boPf3F0aZJ7jKOhyyI_7IPxhYyUn0b4Ho8LfcDUurzA_FIiN7W0yzSa9GM_0s1tt16NrOfuIEoN3gp8zPbop8JQgOr_6W7PbsSWaXc3B6IOGg7uORYxsLFK7TbPXDxTvla6Wc",
+      "desc": "CHATGPT PLUS • MODELO DE INVESTIGACION AVANZADA • SE ENTREGA CORREO Y CONTRASEÑA"
+    },
+    {
+      "id": "e33d4051-1f5e-4fe4-8d25-7296347b4911",
+      "name": "PRIME VIDEO - 1 MES",
+      "category": "Streaming",
+      "price": 55,
+      "promoPrice": 8.5,
+      "badge": "-85% OFF",
+      "featured": false,
+      "stock": 6,
+      "features": [
+        "FULL HD 4K",
+        "PERFIL PRIVADO",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh8vCmZpG3xgj-TNUdfy1MvvV6zDcOHyZOVb_CgrJpO130khH6UWTG_ncwJbKXzFCev9ztD1ryZ2tIpNZBM-ndzYtCwPydbr2SvbQPT4SvwsMryJz69q7nZArNwetCcYPiTP7B-nk9WwETw001SKiq1iZ1wLFvOIJRmf7_BMZ8UtBmiMvSbYIDpTOdjtug",
+      "desc": "FULL HD 4K • PERFIL PRIVADO • SE ENTREGA CORREO Y CONTRASEÑA"
+    },
+    {
+      "id": "e61a3a9a-6473-4ec9-875f-b1489c26cdf7",
+      "name": "YOUTUBE PREMIUN - 1 MES",
+      "category": "Música",
+      "price": 35,
+      "promoPrice": 12,
+      "badge": "-66% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "YOUTUBE MUSIC",
+        "YOUTUBE PREMIUN",
+        "SIN ANUNCIOS",
+        "CORREO PERSONAL"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEhoVTN1rX9U_UgnQSpo1tD0zgQP4Cq_g8JX62uVjsRV7wlkqNZrMdyj5wCC-haTYM4UFgCYdVNfzrJUXxSg6xWGYJqvIvF51kju0NehR2YFNLcwDklIWGBjL3hL-59w9xbWzKSfck8ZwSHUgiB6DL-WMEwO4TT3CCvObbdAxhTKftAPD6kwtcwjpqfHgVE",
+      "desc": "YOUTUBE MUSIC • YOUTUBE PREMIUN • SIN ANUNCIOS"
+    },
+    {
+      "id": "a44a83f6-d154-4fcb-a39e-7876f97fbecd",
+      "name": "APPLE MUSIC - 1 MES",
+      "category": "Música",
+      "price": 38,
+      "promoPrice": 14,
+      "badge": "-63% OFF",
+      "featured": false,
+      "stock": 6,
+      "features": [
+        "PARA DISPOSITIVO IPHONE O ANDROID",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "PRIVADO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEic9DhMd_s5o2CwMJ2RsI95ayJ2zNlISFz9GpccHxdO2KCZc_O7ZCvwVwaCgfkou1G5K087F4brDHr0EprKGomQVXpC58gdVstLHP07Yn1cc1jTeCW6KGTiAf1iKcbgkdrYI0FvJ-Y83eBgxU8PFSn1Vh3LNibBn6ZSQQR_OCLPK90DvOSSE0073MTb1E4",
+      "desc": "PARA DISPOSITIVO IPHONE O ANDROID • SE ENTREGA CORREO Y CONTRASEÑA • PRIVADO"
+    },
+    {
+      "id": "6a1593a1-c17b-4c66-8b8b-7a6ffedddc40",
+      "name": "SPOTIFY PLAN PLATINIUN - 1 MES",
+      "category": "Música",
+      "price": 45,
+      "promoPrice": 12,
+      "badge": "-73% OFF",
+      "featured": false,
+      "stock": 6,
+      "features": [
+        "PARA DISPOSITIVO IPHONE O ANDROID",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "PRIVADO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEhc2BdQgZuLGESw1__eklH1LWJXuzxpXeS9RInIZC0NJOOJxEfvl8YzCpcn2Mz1ke92KliNAk14qMdDeTBVB0Vy3kekKxiDgfOwK9G4xy53_m7gKgEGeSIJbGDnAD6BrHw604GhC4l60aprarpTnW2769QtYlJ_w0MlKKi45VLAFdRbkYSaNOQ2tr_zz7Q",
+      "desc": "PARA DISPOSITIVO IPHONE O ANDROID • SE ENTREGA CORREO Y CONTRASEÑA • PRIVADO"
+    },
+    {
+      "id": "04ecad4d-2fe5-4448-aa23-1fbf5df038d5",
+      "name": "CAPCUT PRO - PC  O LAPTOP - 1 MES",
+      "category": "Edicion De Video",
+      "price": 38,
+      "promoPrice": 16,
+      "badge": "-58% OFF",
+      "featured": false,
+      "stock": 9,
+      "features": [
+        "CAPCUT PRO - TODAS SUS FUNCIONES ACTIVAS",
+        "CUENTA PRIVADA",
+        "1 DISPOSITIVO",
+        "SE ACTIVA A LA PC O LAPTOP POR QR"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgLCz_oZYntKyVLjYdihrfYhCTZp1ICH8PAQ1Ec2cUSuZYMA46ojtRuorhfjIGnWf7gRx_3LsJ452pKJOSvP_zuHWNvLbjqImvtM_CAxS04OC9qetuCXw1DC27p1LJwd0XejDmJBCKUhns7JbCrFABaQNcLKKRx4mAXaKVIZzJxdnEQrm894NqoQ7Vm7Lc",
+      "desc": "CAPCUT PRO - TODAS SUS FUNCIONES ACTIVAS • CUENTA PRIVADA • 1 DISPOSITIVO"
+    },
+    {
+      "id": "b0551388-bf98-48ae-81de-d4814fdc7e26",
+      "name": "TRILLO DE  HBO - PRIME VIDEO - DISNEY",
+      "category": "Streaming",
+      "price": 65,
+      "promoPrice": 18,
+      "badge": "-72% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASA",
+        "1 DISPOSITIVO PARA CADA PLATAFORMA",
+        "1 MES ACTIVADO COMPLETAMENTE"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEggUqNG5EdvYxfCo-y-Ck47028IEHdomLsDXTKmFUyTlk6G7CLWKIdO3Bb87Rslzk-ESayCxqZyzI0cKSURDHKbiTdxgceKxN_woq2Z5MAERCEo6-h8uU_45E3uy7N5_RtTgKMpo3aDNu6T_Q_g_huf8C0GMXiNGe4dyo_FqhJCSANAFDFB1xtCrMTbMAA",
+      "desc": "SE ENTREGA CORREO Y CONTRASA • 1 DISPOSITIVO PARA CADA PLATAFORMA • 1 MES ACTIVADO COMPLETAMENTE"
+    },
+    {
+      "id": "5325f25b-36d8-4b2e-940e-90b16f84127a",
+      "name": "HBO MAX STANDAR - 1 MES",
+      "category": "Streaming",
+      "price": 35,
+      "promoPrice": 6.5,
+      "badge": "-81% OFF",
+      "featured": false,
+      "stock": 6,
+      "features": [
+        "FULL HD 4K",
+        "PERFIL PRIVADO",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiqlj3SkXh3bOneFJjeCxztC--m6W6IafBpYgecLagPQYu2uN72YW77u9kuX3jhjhheavPhtzv0Pt1TCnq6lAy68__6q4dvOZ8ca7HH8zswBiSa-rRLRIg_y6n7RuBvlMG993LH4s2td57u7R77Pf_R6wS5I8XfPD1Xmq7lrOZEsk_3Wcb65EmfJzPh2Yg",
+      "desc": "FULL HD 4K • PERFIL PRIVADO • SE ENTREGA CORREO Y CONTRASEÑA"
+    },
+    {
+      "id": "7b150f30-58ca-4a9d-84a4-84730a275866",
+      "name": "DISNEY PREMIUN PLUS - 1 MES",
+      "category": "Streaming",
+      "price": 35,
+      "promoPrice": 10,
+      "badge": "-71% OFF",
+      "featured": false,
+      "stock": 5,
+      "features": [
+        "FULL HD 4K",
+        "PERFIL PRIVADO",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh4lAau-H_yVTIXqHZbLi15aJ-XsOeW6kqPkoWmR5yAdZaDQhr5G9M6BIB-v-lFnUMXZXXBKa89iCb1PUo_sA888uEfq-8oh_9wU0NJ3OtA4Dpw5Vxa027WJ9P5KP-pIl-XYInlrevoHOO2psBjW5d4TUGvRNLUt2b2w5ngggr50NZTYFsDiNyJpgvu_PU",
+      "desc": "FULL HD 4K • PERFIL PRIVADO • SE ENTREGA CORREO Y CONTRASEÑA"
+    },
+    {
+      "id": "b56d58ce-e673-405e-a87e-1dd32f3438d9",
+      "name": "NETFLIX PREMIUN 4K - 1MES",
+      "category": "Streaming",
+      "price": 55,
+      "promoPrice": 13.5,
+      "badge": "-75% OFF",
+      "featured": false,
+      "stock": 5,
+      "features": [
+        "4K FULL HD",
+        "PERVIL PRIVADO CON PIN",
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjUPGbTIw0ZPlBNyL922PuMQuLcKJ10DtaduB5GqENew4CVCSAfgGCtPT8UpAqWJO5xcH_AIdRsvcLcfnj2IwPc46PNGOtw5uTigISpCry43td-yGG8ORqSLyNsPSRNtAFggb5ektLJvIgXY4fWMWzMqjTEiEk3kt0_Cum4Z_yKf29WsLDV9V8ZuBLJEEQ",
+      "desc": "4K FULL HD • PERVIL PRIVADO CON PIN • SE ENTREGA CORREO Y CONTRASEÑA"
+    },
+    {
+      "id": "dc89203f-f870-4939-81ac-61a07ac62cad",
+      "name": "AUTOCAD A CORRE PERSONAL - 1 AÑO",
+      "category": "Inteligencia Artificial",
+      "price": 1800,
+      "promoPrice": 35,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 9999,
+      "features": [
+        "SE ACTIVA A TU CORREO PERSONAL",
+        "ACCESO PRIVADO",
+        "ACCESO A CUALQUIER DISPOSITIVO CON SU CORREO PERSONAL"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgTg2yh8nnmHZZyO47PDhDNGvZXUzkPb59h8y-VOaXOAJKsSl9ES3y2nvt2fnPFIB4PVU_CvUn6sOfHCePcK_M34-_UyQHvyoiTA2U7UtblTxhSvFjv7eTOhDuiZVkQeg-DsrW0xZ8OFIcjR7UfoCOa_-4k6XxFmlFkyKVbf3FAahL9V0IwfjduAzOElsg",
+      "desc": "SE ACTIVA A TU CORREO PERSONAL • ACCESO PRIVADO • ACCESO A CUALQUIER DISPOSITIVO CON SU CORREO PERSONAL"
+    },
+    {
+      "id": "6e61ad9d-b007-4ecb-aad3-91a39c90b216",
+      "name": "CIVIL 3D A CORREO PERSONAL - 1 AÑO",
+      "category": "Inteligencia Artificial",
+      "price": 1800,
+      "promoPrice": 35,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA A CORREO PERSONAL",
+        "OBTINES TODOS LOS BENEFICIOS ACTIVADO",
+        "PUEDES USARLO EN CUALQUIER DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEhzCoWdR10HgBjE7ppWko1wMOPy_YrRoZ08WbVIHxWkT-Y_bO0xHptnK28L51yIMA4QrGp5wcYFZAhozURCfclNWgGJFhjMXgrwcqa8byJmZTNA-oDIlpbu_MG_WqLud7DFibJunrIsK-ZEFtrfFNYu8pzXAn7tESBFlqFXFuxSsccBkHypzeoVRmD-anc",
+      "desc": "SE ACTIVA A CORREO PERSONAL • OBTINES TODOS LOS BENEFICIOS ACTIVADO • PUEDES USARLO EN CUALQUIER DISPOSITIVO"
+    },
+    {
+      "id": "f404f7f2-9392-4ab7-a50e-1b85186485c2",
+      "name": "WINDOWS 10 HOME - PRO  /  PERPETUA",
+      "category": "Licencias Permanentes",
+      "price": 2000,
+      "promoPrice": 50,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA REMOTAMENTE CON UN KEYS",
+        "ACTIVACION PERMANENTE",
+        "SE ACTIVA A PC O LAPTOP"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjKKezYRh9Iwap_eFNaSh5BLj_m6pGUd3tVygvCnqWF3r1OQowzFfKSebY6l3E47wnrAmj0v32xcekTp_6fB1mqE37kB5kJpvkGixR48WGqZjsrMuK6j_xGvizA16y0OH046sLALDQkd7CppmTnQOMY2t_iEYA0DpzyQtyxLa9_KhihkCQLw5iJVrNlXMA",
+      "desc": "SE ACTIVA REMOTAMENTE CON UN KEYS • ACTIVACION PERMANENTE • SE ACTIVA A PC O LAPTOP"
+    },
+    {
+      "id": "e27362cd-e2e1-4b6e-8106-224cc97e276c",
+      "name": "REVIT A CORREO PERSONAL - 1 AÑO",
+      "category": "Inteligencia Artificial",
+      "price": 1800,
+      "promoPrice": 35,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA A CORREO PERSONAL",
+        "OBTINES TODOS LOS BENEFICIOS ACTIVADO",
+        "PUEDES USARLO EN CUALQUIER DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEi6sCVKnY18pmzQ-I9S4HH5lt6o8zIwRrymz561cVXx1zyFgW_fgMhrudhgJrI8I2oRvzQC8V9-7osyR7JzkSmR6--oqGjU3daCflAftGjgaO13Dns01XsacSjK5bQRZ51y9BuAz74BTkmMOASH-EHACeu2bU8QD9_JsVE2C2I2ov5Q4dErbSjKNFPMp0M",
+      "desc": "SE ACTIVA A CORREO PERSONAL • OBTINES TODOS LOS BENEFICIOS ACTIVADO • PUEDES USARLO EN CUALQUIER DISPOSITIVO"
+    },
+    {
+      "id": "f1cfe813-d95b-4a03-a18e-af83e0afda55",
+      "name": "TURNITIN REVISION DE PLAGIO + DETECCION DE IA - 1 DOCUMENTO",
+      "category": "Inteligencia Artificial",
+      "price": 50,
+      "promoPrice": 25,
+      "badge": "-50% OFF",
+      "featured": false,
+      "stock": 9999,
+      "features": [
+        "SE ESCANEA CUALQUIER DOCUMENTO NO IMPORTA LA CANTIDAD DE HOJA",
+        "TOTALMENTE PRIVADO",
+        "100% HECHO POR EL MISMO SISTEMA DE TURTINITI",
+        "SE ENTREGA EN MENOS DE 30 MINUTOS"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgrH_M492LWZR_U5t5qJIs8-U0i2LH1j7SCHeE_X2x0g0xkUuLjA7vF6wzGh_3mYhGuhSx0YXZajXBTEtoX9H2fH6HmmLJP6CSKPtMEZXpIh6--nsPN9cby_ODHRJP4cBVVaAQW41RYqo-AEXs0F3BwKc4cdu1BL-5Hb_uu89GHr2vbAXib1T3aU4CGssg",
+      "desc": "SE ESCANEA CUALQUIER DOCUMENTO NO IMPORTA LA CANTIDAD DE HOJA • TOTALMENTE PRIVADO • 100% HECHO POR EL MISMO SISTEMA DE TURTINITI"
+    },
+    {
+      "id": "102777d7-7b52-4959-ae28-7a537ef8729a",
+      "name": "PERPELXITY PRO  - 1 MES",
+      "category": "Inteligencia Artificial",
+      "price": 800,
+      "promoPrice": 20,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 996,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "1 DISPOSITIVO",
+        "TRAE CLAUDE SONET Y CHATGPT ULTIMA VERSION"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiqP8w8PyMajiR6SKWbuByI6NWd4aM3Tq1YyFmPcLJZC5rkpEdCj-RAOU1xiilegjXBGqP87sb0-vG8DfmgOGmvRftFtibeLykRmiO3COrSjxvOuG4T_1EKm0oIHDTlqTQZZ4vVQS27NlDxetedsZPVB_jcsEmq50Z4tZb-c5fbU0Uacze3YvQ0OPw3Fm4",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • 1 DISPOSITIVO • TRAE CLAUDE SONET Y CHATGPT ULTIMA VERSION"
+    },
+    {
+      "id": "de6b5768-9ea5-4eca-9313-49933be3b995",
+      "name": "CAPCUT PRO - PC  Y MOVIL - 1 MES",
+      "category": "Edicion De Video",
+      "price": 47,
+      "promoPrice": 27.5,
+      "badge": "-41% OFF",
+      "featured": false,
+      "stock": 9,
+      "features": [
+        "CAPCUT PRO - TODAS SUS FUNCIONES ACTIVAS",
+        "CUENTA PRIVADA Y COMPLETA",
+        "2 DISPOSITIVO",
+        "SE ENTREGA CORREO Y CONTRASEÑA"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEimgccB2QYYv43hZkXPAG4PLchxb1mU3AHEdUyYa20p6ZbscqSEp1d55LPmJJVvgIOCIxgDSVV2DzvPIy4oZqqKLkEhtqiHBqnJHcM2J-sHS0wjLRauQglfMj_frGA8jZXzasKL5u4z2v2-y7X6hQz77z2e8T1OLuh0IP09nDCK_k_0WtA83PKo0hfT0nA",
+      "desc": "CAPCUT PRO - TODAS SUS FUNCIONES ACTIVAS • CUENTA PRIVADA Y COMPLETA • 2 DISPOSITIVO"
+    },
+    {
+      "id": "4b4e2658-b102-45c7-a34c-ba1ccf59370e",
+      "name": "CANVA PRO - 1 MES",
+      "category": "Inteligencia Artificial",
+      "price": 35,
+      "promoPrice": 6.5,
+      "badge": "-81% OFF",
+      "featured": false,
+      "stock": 9999,
+      "features": [
+        "SE ACTIVA A TU CORREO PERSONAL",
+        "ACCESO PRIVADO",
+        "ACCESO A CUALQUIER DISPOSITIVO CON SU CORREO PERSONAL"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEg0LrpSCSuTp0tyyROknfhMTOdHqTu4Gg28Gmy3DLz9Yv0p_YvSJxbOOTKN51IU36AFqw1DqKqmitJQgTSZ2jF6Itg2zAoe0l1ZwoyNKSj9fE9I8F8vglSkzfvrhk03BDtHqzcpMWNBcdjJjKb0QTNOhlUwgud7GMjhbOHUAdV0pNcTS8r2ZsVng5M4nS8",
+      "desc": "SE ACTIVA A TU CORREO PERSONAL • ACCESO PRIVADO • ACCESO A CUALQUIER DISPOSITIVO CON SU CORREO PERSONAL"
+    },
+    {
+      "id": "9cfdb840-db41-4426-9895-2b3c8556ac60",
+      "name": "ADOBE PRO SUIK COMPLETA - 1 MES",
+      "category": "Edicion De Video",
+      "price": 300,
+      "promoPrice": 35,
+      "badge": "-88% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SUIK COMPLETA DE +49 PROGRAMAS PARA USAR",
+        "CUENTA PRIVADA",
+        "1 DISPOSITIVO",
+        "SE ENTREGA CORREO Y CONTRASEÑA"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjdjip-5qSAHjwl33i_sDOx0XgEcGnnzIRbQy6gXZgHiKt-zlRO1Z3wEaTV9ahdwcx8yq-_o-YhBxmBINYechonEEhgKRs3YmQFSgT2gS704CPzsZ3Y2FUjGoV4iSHicESI1PNeLRbGkLKUiv0e8IKfTUZb6ZmDBIWcjd9f1z6YhCFLEhSZs-2R3tDbNLI",
+      "desc": "SUIK COMPLETA DE +49 PROGRAMAS PARA USAR • CUENTA PRIVADA • 1 DISPOSITIVO"
+    },
+    {
+      "id": "9a5d5c92-c3c5-4633-b49b-d63e9297fd80",
+      "name": "GEMINI PRO A CORREO PERSONAL - 1 MES",
+      "category": "Inteligencia Artificial",
+      "price": 99,
+      "promoPrice": 15,
+      "badge": "-85% OFF",
+      "featured": false,
+      "stock": 10,
+      "features": [
+        "SE ACTIVA A CORREO PERSONAL",
+        "OBTINES TODOS LOS BENEFICIOS ACTIVADO",
+        "PUEDES USARLO EN CUALQUIER DISPOSITIVO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiaUA0qoVmw7OjJQIYXkOQfhF6yF8VgZJnuPEA8LE-ivMp8UbxB_nKERVVgF3gXnme_hFe38Z6rWx-vdjV19jrUliTo0fB0MQNk_txTp1guyhqZTOBFpJ5yUSXulSG1Wd5yyxuoyfCGekPIBAfeP0JVAA0uKE9TjTQt0mnbi1MkavBOO0DoQhdbKxU1ox8",
+      "desc": "SE ACTIVA A CORREO PERSONAL • OBTINES TODOS LOS BENEFICIOS ACTIVADO • PUEDES USARLO EN CUALQUIER DISPOSITIVO"
+    },
+    {
+      "id": "ab1ea94c-43cc-4dac-a793-65daa08a1f1f",
+      "name": "WINDOWS 11 HOME - PRO  /  PERPETUA",
+      "category": "Licencias Permanentes",
+      "price": 2000,
+      "promoPrice": 50,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA REMOTAMENTE CON UN KEYS",
+        "ACTIVACION PERMANENTE",
+        "SE ACTIVA A PC O LAPTOP"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEigwo8KOknZaRsWqtj6aUDf8J64a0IWYBbeKVhrbZYWmC72gvq3bSiwXLTg-o5inWgOhCyy_uWYhXk9jqPjUx8reZXn0bY-Uzg96Mk9Sr4qPQ4_19fVkrSJ1kbirLi1FRgSo1Ug8UOQ0lDkpRE4RQ9c-tL0_Am4hSdfgIIwTCi4lqnr11TRoRlDlMGPUTc",
+      "desc": "SE ACTIVA REMOTAMENTE CON UN KEYS • ACTIVACION PERMANENTE • SE ACTIVA A PC O LAPTOP"
+    },
+    {
+      "id": "d24376c7-ea35-41fc-b98f-24bda4a12841",
+      "name": "TURNITIN REVISION DE PLAGIO - 1 DOCUMENTO",
+      "category": "Inteligencia Artificial",
+      "price": 35,
+      "promoPrice": 15,
+      "badge": "-57% OFF",
+      "featured": false,
+      "stock": 9999,
+      "features": [
+        "SE ESCANEA CUALQUIER DOCUMENTO NO IMPORTA LA CANTIDAD DE HOJA",
+        "TOTALMENTE PRIVADO",
+        "100% HECHO POR EL MISMO SISTEMA DE TURTINITI",
+        "SE ENTREGA EN MENOS DE 30 MINUTOS"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEgs_5zr2n12b2R0Za9C7DH2Wenfm8v1naGD9yq5uKvlGcMro-9ouW4qKtkDU5Xx_UfCh9TaDKYqWZrDD-mbR9XFYbDCDrq79FesWK3Zd25Ncjm3yLSz72aB5WxgMv5UwE8KEfgp9jaFJffg89UgizP_koH5qPoR1Uxeb6QZBh55dTNPZnaldCfdQim4zOc",
+      "desc": "SE ESCANEA CUALQUIER DOCUMENTO NO IMPORTA LA CANTIDAD DE HOJA • TOTALMENTE PRIVADO • 100% HECHO POR EL MISMO SISTEMA DE TURTINITI"
+    },
+    {
+      "id": "1364e2c4-b4a3-4ed2-a661-3eb78ddf4ec1",
+      "name": "LICENCIA DE OFFICE - 2019- 2021-2024 - 365 PERPETUA",
+      "category": "Licencias Permanentes",
+      "price": 1500,
+      "promoPrice": 50,
+      "badge": "-97% OFF",
+      "featured": false,
+      "stock": 9999,
+      "features": [
+        "SE ACTIVA REMOTAMENTE LICENCIA PERMANENTE",
+        "PARA PC Y LAPTOP",
+        "CUALQUIER TIPO DE OFFICE DISPONIBLE"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEj1WcKR18ySXI4PG75NXLZq_IW_se4Kg2CQzC213KGiWAsfT2xTDd-AkcycbKHnwOi79NuQ3vG7qXU-2pic6LcpF44uTeeWjG2BsbVHCqe52k9v29HFOUFGFTpWLzlSwBzP-AMN2XC2iySM-W82IWc931QokDfx4TGYLlFWp7RElsLUDotzSMXpw_-1yNA",
+      "desc": "SE ACTIVA REMOTAMENTE LICENCIA PERMANENTE • PARA PC Y LAPTOP • CUALQUIER TIPO DE OFFICE DISPONIBLE"
+    },
+    {
+      "id": "37881c99-9689-416c-9d18-ef04a4bfff26",
+      "name": "CHAT GPT PLUS X 1 DIAS",
+      "category": "Inteligencia Artificial",
+      "price": 80,
+      "promoPrice": 5,
+      "badge": "-94% OFF",
+      "featured": true,
+      "stock": 999,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "ACCESO A UN DISPOSITIVO",
+        "ACCESO X 3DIAS",
+        "ACCESO ILIMITADO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgezgdxSohbsV3IxMpS5EBXuPRVgOGe2ERghg0MoQ5fZyYN4rnw7Hu4KGVPDcPckXdxp6WwpaT2gAASDlD_Jk1oG59GkgIBliD-A5MhRkRmafN-JU7wq0aaFngpN1hauXwc8Mgvr-1VGl1gcD1hginF5p_N_60KufjT88ubJ8iIpO3XiIl0Xdm9-98DJjU/s1600/chattgpt%20%205%20sol%20%201%20dia.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • ACCESO A UN DISPOSITIVO • ACCESO X 3DIAS"
+    },
+    {
+      "id": "54c1b4dd-3d26-4e6b-967d-5c4298d4f805",
+      "name": "PACK DE STREMING - HBO MAX  + PRIME VIDEO",
+      "category": "Streaming",
+      "price": 60,
+      "promoPrice": 10,
+      "badge": "-83% OFF",
+      "featured": false,
+      "stock": 10,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "MAXIMO EN UN SOLO DISPOSITIVO",
+        "USO SI DESEAS EN  PC - LAPTOP - MOVIL - TV"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjfpbhI_eNT5Pdi-9Q5xefhQRwOSI31Yuu5XVQzf34zAVqP59oFGTm20tXwVBUs9lflqOPL4DXGt7_pl9hAzWsvOC6KZsP-oYuFWCpKa4ujBtzOKkX3a-7cpABd4edc-6zc7mhh1EKIXMLpcOsh4GGOR2BjbAEWe4IBg-1SS5cVLhZTQqc7hdRSA1mQgZE/s1600/image.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • MAXIMO EN UN SOLO DISPOSITIVO • USO SI DESEAS EN  PC - LAPTOP - MOVIL - TV"
+    },
+    {
+      "id": "dd603ccf-1590-4971-ae21-79f86b31e11c",
+      "name": "CLAUDE CODE - 100K TOKENS",
+      "category": "Inteligencia Artificial",
+      "price": 50,
+      "promoPrice": 15,
+      "badge": "-70% OFF",
+      "featured": false,
+      "stock": 20,
+      "features": [
+        "CLAUDE CODE USO POR LA TERMINA",
+        "SE BRINDA INSTRUCCIONES DE ACTIVACION",
+        "100K DE TOKENS =  10 USD DE CREDITO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEixJRwkUFGXHdI7Kc7mcbm7Fwyk-ZDy6_xKDzz1p4nEotWdJsFdYDRC1KPLBr651Go2h-h767JYN_0SFgV2rUFTFywWMKIdQNWo3DN6h_mcVFUwr1wsimhKd3DJcuRCk9lmm8A5s_CFg4o0hDd91IFFKvpZwgMFfWuyRHEaUYruDePr7_jragRkDRHPpKk",
+      "desc": "CLAUDE CODE USO POR LA TERMINA • SE BRINDA INSTRUCCIONES DE ACTIVACION • 100K DE TOKENS =  10 USD DE CREDITO"
+    },
+    {
+      "id": "0f4c8efc-adab-4faa-8bd4-04e3fa898352",
+      "name": "CANVA PRO DE X VIDA",
+      "category": "Inteligencia Artificial",
+      "price": 500,
+      "promoPrice": 15,
+      "badge": "-97% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA A CORREO PRESONAL",
+        "USO EN PC O MOVIL",
+        "ACTIVACION INMEDIATA"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEg57paFNxD7VhxflelqGi1yGy8Wii25de54eHQ7_twsIAj2l7B7qzd4r55IEFE9y1W1S_aVHzy4T8RujipqcUAeO1TQHZexbUNQJ-nyVFNKeJgpzSqHaZ25Y0ZImErQxgpkSJjNT4kK1yZh3qyrco_BwaX7xYxZtdM_uu0s5Dqrw4P-ipvQZQNuWVPFG4I",
+      "desc": "SE ACTIVA A CORREO PRESONAL • USO EN PC O MOVIL • ACTIVACION INMEDIATA"
+    },
+    {
+      "id": "3dccf223-1f53-4dbd-a2a5-c0648785282d",
+      "name": "CANVA PRO X 5 MESES",
+      "category": "Inteligencia Artificial",
+      "price": 65,
+      "promoPrice": 7,
+      "badge": "-89% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA A CORREO PERSONAL",
+        "ACTIVACION INMEDIATA",
+        "SE PUEDE USAR EN PC O MOVIL"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjLDv1RBr2zZ3qv6T96L01VRWLWiAYDC5c7aNGVkNWw0LjW6NUF7oDqNsoibXF3A1-rUWytclqD9Whmd10gj0jaT1bS8Trx_-VXQtFYU-iOvV3I36lqCzmgEv5XBvVMaJmDsTG44Riu35_S_5SsIsPzbXg6j5ddsjlFNvA9s-boRNhfYUZzz7VzDz1wjG4",
+      "desc": "SE ACTIVA A CORREO PERSONAL • ACTIVACION INMEDIATA • SE PUEDE USAR EN PC O MOVIL"
+    },
+    {
+      "id": "7e3084a5-5a70-4796-85bc-47bb4ca03faf",
+      "name": "CHATGPT PLUS + CANVA PRO X 30 DIAS",
+      "category": "Inteligencia Artificial",
+      "price": 200,
+      "promoPrice": 25,
+      "badge": "-88% OFF",
+      "featured": false,
+      "stock": 25,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA PARA CHATGPT",
+        "CANVA PRO SE TE ACTIVA A TU CORREO PERSONAL",
+        "USO X 30 DIAS"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj70GK4iJi78sqd6udih7NgOT06szkRC3wmoRPDzxvg_zQhl5kxJ9Ck2pQRyOBQpBGHnO9yr1c82J4KeWT-btFrodP5iy6aeTt9CgMQV0mzet0ep4fZMFz9TusBX-nD_7dhRcCXm1hxkR5v-V5KwKq9dy5Nm7WaeChIn-lwjRHbhV19QW-EP9sooFAm4II/s1600/image.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA PARA CHATGPT • CANVA PRO SE TE ACTIVA A TU CORREO PERSONAL • USO X 30 DIAS"
+    },
+    {
+      "id": "432ea629-be53-49fe-b2d9-ccb12662debd",
+      "name": "CHATGPT PRO X 20",
+      "category": "Inteligencia Artificial",
+      "price": 800,
+      "promoPrice": 50,
+      "badge": "-94% OFF",
+      "featured": true,
+      "stock": 999,
+      "features": [
+        "CHATGPT PRO X 20",
+        "MODELO DE INVESTIGACION AVANZADA",
+        "HASTA 7 CUENTAS ACTIVADAS PARA USAR"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEikrBsVgF-xHjVNZXKo0xDVOQzSpNxfJKmX37rOr_Jeph8xpwKrmJdaYBTDrGTlKHf4_VQrtS50hzR6dijL_EXVx1zN-ItgUrNBdNxGn7JvLT1YDZH1MFixP7qpf3lHF1GVkRZg28Po26qpfY2R1y1v9r_cwOgVyBN4fSZBgHvXDJ7PnLizzOxk5eHTlxE",
+      "desc": "CHATGPT PRO X 20 • MODELO DE INVESTIGACION AVANZADA • HASTA 7 CUENTAS ACTIVADAS PARA USAR"
+    },
+    {
+      "id": "8e619a5a-8d5f-4f37-9000-23ff964cdb9c",
+      "name": "CLAUDE MAX - 10 CUENTAS PARA USAR",
+      "category": "Inteligencia Artificial",
+      "price": 5000,
+      "promoPrice": 90,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 99999,
+      "features": [
+        "CLAUDE MAX USO POR LA WEB",
+        "10 CUENTAS DE CLAUDE MAX PARA USAR",
+        "SOLO DISPONIBLE EN PC O LAPTOP",
+        "GARANTIA COMPLETA 30 DIAS"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEjxfIIAIPitsf9cnrWF3R8cDE_Xi518Z3HNns1ju9UvRxwE4pQd0IsmacV_y_joaLDEML1141L_vDsfi3UIBhOj0vvytUS8Gn1B_I_OGVdmwC7WKpPnIpaPDsdJfI4cc9-Wgzrypr6DSmuGLsYWDfqnVY6pXT1eahgsFf4DA7b9xEEV0axozzQNxj4OtyY",
+      "desc": "CLAUDE MAX USO POR LA WEB • 10 CUENTAS DE CLAUDE MAX PARA USAR • SOLO DISPONIBLE EN PC O LAPTOP"
+    },
+    {
+      "id": "744e3c19-7d75-407f-8043-6da0a7ca6016",
+      "name": "PARAMOUNT + HBO MAX ",
+      "category": "Streaming",
+      "price": 85,
+      "promoPrice": 10,
+      "badge": "-88% OFF",
+      "featured": false,
+      "stock": 39,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "ACESSO A UN SOLO DISPOSITIVO",
+        "MOVIL - TV - PC"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMBHVDEu-ikX0vHlwkoWLHquLmpH4EBPSUpZxdQgc6rzNVPgJmDycvJzvHXQNUenpZlCDVlBhexNhDo2Bbdhe9GMruymRI96RXXtVX7pL4oCyNXpstFNdjbMQyYJHdwN26_xMU4JZgaMGuj7S9iV9ReQtlg5g2oXl5vTH8d_zc4s6WMspKGFa-M_8pxKs/s1600/image.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • ACESSO A UN SOLO DISPOSITIVO • MOVIL - TV - PC"
+    },
+    {
+      "id": "431fba31-89b9-4c9a-9748-a5a4382a0430",
+      "name": "CANVA PRO X TODO ESTE AÑO 2026",
+      "category": "Inteligencia Artificial",
+      "price": 50,
+      "promoPrice": 5,
+      "badge": "-90% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "SE ACTIVA A CORREO PERSONAL",
+        "ACTIVACION INMEDIATA",
+        "USO EN PC O LAPTOP O CELULAR"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEiHGUvETtUopHH-x0ZclkO1I1j7B8Q_XQoNh3y27Pe-K9dnwOtZdrJLR7sc78QS7z_HHS9VU4DR-InvVl_b_o9VoYt54-9V8-_lnaNuymeVA6xQ87xQ5QMAch0tarJ7Jl2uI9fLbI0sMVtimmlXut2Vg42ijtOQZMHx5IlX8y7zItIqs8w6jtKdCUF2wPU",
+      "desc": "SE ACTIVA A CORREO PERSONAL • ACTIVACION INMEDIATA • USO EN PC O LAPTOP O CELULAR"
+    },
+    {
+      "id": "9756c1a7-3d9e-40de-857f-655d4dac4266",
+      "name": "PARAMOUNT + DISNEY PREMIUN PLUS",
+      "category": "Streaming",
+      "price": 58,
+      "promoPrice": 10,
+      "badge": "-83% OFF",
+      "featured": false,
+      "stock": 19,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "USO EN UN SOLO DISPOSITIVO",
+        "MOVIL - PC - TV"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_SS44pxYDoFVmTz2aERZzjV_6jGUZCYwUHzcYpai3wBIVnCQcpUnX1X5snipxyeilGRCl4wdcdgMChrUBh2RwZRDjv2EllQx71Roz2Ldx8Hb8CAahHLGyTwdFXj9i73DoYz_Xl8y37IqYOX1aMkR36T_3v0lNLrgb5l4iTzdAbruKE_yQXsdLfGFD3Kg/s1600/image.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • USO EN UN SOLO DISPOSITIVO • MOVIL - PC - TV"
+    },
+    {
+      "id": "8fa6c8f2-85ec-428d-8312-adb1d9d32d8f",
+      "name": "CANVA PRO - 1 MES",
+      "category": "Inteligencia Artificial",
+      "price": 20,
+      "promoPrice": 3,
+      "badge": "-85% OFF",
+      "featured": false,
+      "stock": 999,
+      "features": [
+        "A CORREO PERSONAL",
+        "ACCTIVACION INMEDIATA",
+        "USO EN PC Y MOVIL AL MISMO TIEMPO"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/a/AVvXsEh8KN8zfVRgWtv2QoUv6RZh4akpGVRS4HFlXn0potSBdwafetXZ33QfHEZb-NqGTM1-OIuP0Ei2m4WTlcSqOg8tDk_cd_aCJxGH2aJR2_LXUplBnvEzA20Ncm8T1YZ1b5Rlut0WwQu37DOFlorkcIEq5mNB6R6R2c4RHJkf0bgO1C289wmDpJnSCNIA-VY",
+      "desc": "A CORREO PERSONAL • ACCTIVACION INMEDIATA • USO EN PC Y MOVIL AL MISMO TIEMPO"
+    },
+    {
+      "id": "6e4e5954-decf-47b2-b8cc-cdc054c1bb7c",
+      "name": "PARAMOUNT + PRIME VIDEO",
+      "category": "Streaming",
+      "price": 65,
+      "promoPrice": 10,
+      "badge": "-85% OFF",
+      "featured": false,
+      "stock": 19,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "MAXIMO EN 1 DISPOSTIIVP",
+        "MOVIL - TV - PC"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf4ziuiHzp5twNcj7oIhOLMG4zStDKa58mcEv76eFelVJqvaAtsPr1QiNLeeUZOBUijAwrPfAeOYk8cyCspsic7ptrCb064lWQtjon0LNJIUVXiIQkvWmpoqgxrpIiPSNCV29l4ZQaAIoqQOHoqO7O57S2JFV76nvZLDFqxRNMzriOe3ig7GCUFiAYEuM/s1600/image.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • MAXIMO EN 1 DISPOSTIIVP • MOVIL - TV - PC"
+    },
+    {
+      "id": "0874ea4b-1a51-4771-8d4e-75efe65bdf88",
+      "name": "CHATGPT PLUS +  CODEX ",
+      "category": "Inteligencia Artificial",
+      "price": 80,
+      "promoPrice": 20,
+      "badge": "-75% OFF",
+      "featured": false,
+      "stock": 10,
+      "features": [
+        "SE ENTREGA CORREO Y CONTRASEÑA",
+        "SOLO SE TRABAJA Y USA POR LA WEB",
+        "CODEX SE RECARGA DIARIO LOS CREDITOS",
+        "USO X MES"
+      ],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRh5M-sUw9dGhstS_9636E-uZanaa2QksWezBRM7Yn6XG8MbWXXL-E_wIcCsfKMzLycWlkXxL23ib7oumKIwCBy2u4PdEm3GCV5IjPXGnpRk7TnnSVbZq2989cYAhfFjGVfLId-OxIQARNVj0n_Dk_AsrmdALn7mA1QKGMDak56KbKH_2QlCovSbEr_oA/s1600/image.png",
+      "desc": "SE ENTREGA CORREO Y CONTRASEÑA • SOLO SE TRABAJA Y USA POR LA WEB • CODEX SE RECARGA DIARIO LOS CREDITOS"
+    },
+    {
+      "id": "8d5ca236-f8e2-42fb-adc1-ec3dd7fd31b7",
+      "name": "PACK DE 3 IAS - CHATGPT PRO + CLAUDE MAX + PERPLEXITY MAX",
+      "category": "Otros",
+      "price": 5000,
+      "promoPrice": 100,
+      "badge": "-98% OFF",
+      "featured": false,
+      "stock": 998,
+      "features": [],
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNhY-khPi2Lj6fHWZFmBH1jOR677sS3OgPADSIoYe8TqaOB_n3YuCID2stlj6G1FKUQZZiS9lUn4bkwQaUNAWrfLh9bUrX3pVhVhXgXDehqbXaeOkw3C6Bu7B1HQGehHNyW36GY3KPrscvHjDbkMIPWz4B5jehxZyAThyphenhyphenAX9Kj7iFhuZfkkiL4E411OV4/s1600/image.png",
+      "desc": ""
+    }
+  ]
+}

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Administración — Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=13" />
+</head>
+<body class="admin-page-body">
+  <!-- PANTALLA DE ACCESO CON CONTRASEÑA -->
+  <div id="adminLoginGate" class="admin-login-gate">
+    <form id="adminLoginForm" class="admin-login-card">
+      <div class="admin-login-icon">🔒</div>
+      <h2>Acceso al Panel Admin</h2>
+      <p class="modal-sub">Ingresa la contraseña de administrador para gestionar el catálogo.</p>
+      <div class="form-group">
+        <label for="adminPasswordInput">Contraseña</label>
+        <input type="password" id="adminPasswordInput" placeholder="••••••••" required autofocus />
+      </div>
+      <p id="adminLoginError" class="admin-login-error hidden">Contraseña incorrecta. Intenta nuevamente.</p>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Ingresar al Panel</button>
+      <a href="index.html" class="btn btn-ghost" style="width:100%;text-decoration:none;">← Volver al Catálogo</a>
+    </form>
+  </div>
+
+  <div class="admin-shell hidden" id="adminShell">
+    <!-- Sidebar -->
+    <aside class="admin-sidebar">
+      <nav class="admin-sidebar-nav">
+        <button class="admin-tab active" data-tab="products">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          <span>Productos &amp; Ofertas</span>
+        </button>
+        <button class="admin-tab" data-tab="refs">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <span>Referencias</span>
+        </button>
+        <button class="admin-tab" data-tab="funnels">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+          <span>Crear Embudos</span>
+        </button>
+        <button class="admin-tab" data-tab="payments">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <span>Pagos &amp; WhatsApp</span>
+        </button>
+      </nav>
+
+      <div class="admin-sidebar-footer">
+        <button id="exportJsonBtn" class="btn btn-terracotta" style="width:100%;">Exportar JSON</button>
+        <button id="resetDemoBtn" class="btn btn-ghost" style="width:100%;">Restaurar Catálogo</button>
+        <button id="adminLogoutBtn" class="btn btn-ghost" style="width:100%;">Cerrar Sesión</button>
+        <a href="index.html" class="btn btn-ghost" style="width:100%;text-decoration:none;">← Volver al Catálogo</a>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="admin-workspace">
+      <div class="admin-breadcrumb-bar">
+        <span class="crumb-muted">admin workspace</span>
+        <span class="crumb-sep">/</span>
+        <strong id="adminCurrentCrumb">Panel Admin</strong>
+      </div>
+
+      <header class="admin-workspace-header">
+        <div>
+          <h1>Panel <em>Admin.</em></h1>
+          <p class="modal-sub">Gestiona tus productos, URLs de imágenes, referencias, embudos y medios de cobro.</p>
+        </div>
+        <div class="admin-stats-bar" style="padding:0;background:transparent;border:none;">
+          <div class="admin-stat">
+            <span class="admin-stat-label">Referencias</span>
+            <strong id="statRefs">0</strong>
+          </div>
+          <div class="admin-stat">
+            <span class="admin-stat-label">Productos</span>
+            <strong id="statProds">0</strong>
+          </div>
+          <div class="admin-stat">
+            <span class="admin-stat-label">Embudos</span>
+            <strong id="statFunnels">0</strong>
+          </div>
+          <div class="admin-stat">
+            <span class="admin-stat-label">Cambio USD</span>
+            <strong id="statRate">S/ 3.75</strong>
+          </div>
+        </div>
+      </header>
+
+      <div class="admin-workspace-content">
+        <!-- TAB 1: PRODUCTOS -->
+        <div id="tab-products" class="admin-tab-content active">
+          <form id="productForm" class="admin-form">
+            <h3>Agregar / Editar Producto</h3>
+            <input type="hidden" id="prodId" />
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prodName">Nombre del Producto *</label>
+                <input type="text" id="prodName" placeholder="Ej: ChatGPT Plus 1 Mes" required />
+              </div>
+              <div class="form-group">
+                <label for="prodCategory">Categoría *</label>
+                <select id="prodCategory">
+                  <option value="Streaming">Streaming</option>
+                  <option value="Inteligencia Artificial">Inteligencia Artificial</option>
+                  <option value="Música">Música</option>
+                  <option value="Edicion De Video">Edicion De Video</option>
+                  <option value="Licencias Permanentes">Licencias Permanentes</option>
+                  <option value="Otros">Otros</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row three-col">
+              <div class="form-group">
+                <label for="prodPrice">Precio Normal (S/) *</label>
+                <input type="number" id="prodPrice" step="0.01" min="0" placeholder="65.00" required />
+              </div>
+              <div class="form-group">
+                <label for="prodPromoPrice">Precio Oferta (S/ opcional)</label>
+                <input type="number" id="prodPromoPrice" step="0.01" min="0" placeholder="16.00" />
+              </div>
+              <div class="form-group">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                  <label for="prodBadge">Etiqueta Promoción</label>
+                  <button type="button" id="genProdBadgeBtn" class="btn btn-ghost btn-sm" style="padding:2px 8px;font-size:0.72rem;">✨ Generar</button>
+                </div>
+                <input type="text" id="prodBadge" placeholder="Ej: -35% OFF / Top Ventas" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="prodImage">URL de Imagen del Producto</label>
+                <input type="url" id="prodImage" placeholder="https://..." />
+              </div>
+              <div class="form-group">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+                  <label for="prodDesc">Descripción / Características</label>
+                  <button type="button" id="genProdDescBtn" class="btn btn-ghost btn-sm" style="padding:2px 8px;font-size:0.72rem;">✨ Generar</button>
+                </div>
+                <input type="text" id="prodDesc" placeholder="FULL HD 4K • PERFIL PRIVADO • 1 DISPOSITIVO" />
+              </div>
+            </div>
+
+            <label class="checkbox-item" style="width:fit-content;">
+              <input type="checkbox" id="prodFeatured" />
+              <span>★ Mostrar en sección Productos Destacados</span>
+            </label>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="saveProdBtn">Guardar Producto</button>
+              <button type="button" class="btn btn-ghost hidden" id="cancelEditProdBtn">Cancelar Edición</button>
+            </div>
+          </form>
+
+          <div class="admin-list-toolbar">
+            <h3>Lista de Productos</h3>
+            <input type="search" id="adminProdSearch" class="admin-search-input" placeholder="Buscar producto por nombre o categoría..." />
+          </div>
+          <div class="admin-list" id="adminProductsList"></div>
+        </div>
+
+        <!-- TAB 2: REFERENCIAS -->
+        <div id="tab-refs" class="admin-tab-content">
+          <form id="refForm" class="admin-form">
+            <h3>Agregar Referencia por URL</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="refUrl">URL de la Imagen *</label>
+                <input type="url" id="refUrl" placeholder="https://ejemplo.com/comprobante.jpg" required />
+              </div>
+              <div class="form-group">
+                <label for="refTitle">Título / Nota corta</label>
+                <input type="text" id="refTitle" placeholder="Ej: ChatGPT Plus activado - Cliente Perú" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:fit-content;">+ Agregar al Carrusel</button>
+          </form>
+
+          <div class="admin-list" id="adminRefsList"></div>
+        </div>
+
+        <!-- TAB 3: CREAR EMBUDOS (DIVIDIDO EN 2 PARTES: CONFIGURADOR + VISTA PREVIA) -->
+        <div id="tab-funnels" class="admin-tab-content">
+          <div class="funnel-builder-split">
+            <!-- LADO IZQUIERDO: CONFIGURACIÓN Y SELECCIÓN DE PRODUCTOS -->
+            <form id="funnelForm" class="admin-form funnel-builder-left">
+              <h3>⚡ Crear Embudo / Unir Productos</h3>
+
+              <div class="form-group">
+                <label for="funnelTitle">Nombre del Embudo / Mezcla *</label>
+                <input type="text" id="funnelTitle" placeholder="Ej: Planes ChatGPT Plus & Pro" required />
+              </div>
+
+              <div class="form-group">
+                <label for="funnelSlug">URL Personalizada (toma el dominio principal automáticamente) *</label>
+                <div class="slug-input-wrap">
+                  <span class="slug-prefix" id="funnelDomainPrefix">https://tudominio/#</span>
+                  <input type="text" id="funnelSlug" placeholder="promocion-canva-pro" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <label for="funnelSubtitle">Texto de urgencia / Descripción persuasiva</label>
+                  <button type="button" id="generateCopyBtn" class="btn btn-primary btn-sm">✨ Generar texto persuasivo</button>
+                </div>
+                <textarea id="funnelSubtitle" rows="2" class="admin-textarea" placeholder="Pulsa 'Generar texto persuasivo' después de elegir tus productos o escribe tu propio texto..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="funnelBannerImage">🖼️ URL de Imagen de Beneficios / Promocional (opcional)</label>
+                <input type="url" id="funnelBannerImage" placeholder="https://ejemplo.com/imagen-beneficios.jpg" />
+              </div>
+
+              <div class="form-group">
+                <label for="funnelBenefits">¿Por qué comprarlo sí o sí? (Beneficios clave — 1 por línea)</label>
+                <textarea id="funnelBenefits" rows="3" class="admin-textarea" placeholder="Ahorra hasta un 85% frente al precio oficial&#10;Activación rápida y garantizada por WhatsApp&#10;Ideal para trabajo, estudios y entretenimiento sin límites"></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="funnelBonus">🎁 Bono / Garantía destacada</label>
+                  <input type="text" id="funnelBonus" value="Activación inmediata + Garantía total y soporte por WhatsApp" />
+                </div>
+                <div class="form-group">
+                  <label for="funnelScarcity">🔥 Aviso de escasez (cupos)</label>
+                  <input type="text" id="funnelScarcity" value="⚠️ Solo quedan 4 accesos con este precio especial hoy" />
+                </div>
+              </div>
+
+              <!-- Opciones: Tiempo Límite y Oferta Limitada -->
+              <div class="funnel-options-box">
+                <label class="checkbox-item">
+                  <input type="checkbox" id="funnelHasTimer" checked />
+                  <span>⏳ Activar Tiempo Límite (Contador evergreen por visita)</span>
+                </label>
+                <div id="funnelTimerConfig" class="form-group" style="margin-top:8px;">
+                  <label for="funnelMinutes">Duración del contador (minutos)</label>
+                  <input type="number" id="funnelMinutes" min="1" value="15" />
+                </div>
+
+                <label class="checkbox-item" style="margin-top:10px;">
+                  <input type="checkbox" id="funnelHasOffer" checked />
+                  <span>🔥 Activar Oferta Limitada (Precio especial de combo)</span>
+                </label>
+                <div id="funnelOfferConfig" class="form-row" style="margin-top:8px;">
+                  <div class="form-group">
+                    <label for="funnelPrice">Precio Oferta Combo (S/)</label>
+                    <input type="number" id="funnelPrice" step="0.01" min="0" placeholder="45.00" />
+                  </div>
+                  <div class="form-group">
+                    <label for="funnelOfferBadge">Etiqueta Oferta</label>
+                    <input type="text" id="funnelOfferBadge" value="OFERTA LIMITADA" placeholder="OFERTA FLASH" />
+                  </div>
+                </div>
+
+                <!-- Potenciadores de Conversión para Meta / TikTok Ads -->
+                <div style="margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.08);display:flex;flex-direction:column;gap:8px;">
+                  <span style="font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#e86a33;">Potenciadores para Meta &amp; TikTok Ads</span>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="funnelHasNotifs" checked />
+                    <span>🔔 Notificaciones de compra SOLO de los productos elegidos</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="funnelHasViewers" checked />
+                    <span>👀 Contador de personas viendo esta oferta ahora</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="funnelHasFaq" checked />
+                    <span>🛡️ Bloque Anti-Objeciones (Entrega, Garantía y Pagos)</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="funnelStickyCta" checked />
+                    <span>📱 Botón flotante fijo abajo en móvil para cierre rápido</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="funnelHasRating" checked />
+                    <span>⭐ Sello de calificación 4.9/5 (+480 clientes satisfechos)</span>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" id="funnelHasQuickWa" checked />
+                    <span>💬 Botón de consulta rápida por WhatsApp (recupera indecisos)</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Selección de productos -->
+              <div class="form-group">
+                <label>Elige los productos para unir en este embudo *</label>
+                <input type="search" id="funnelProdFilter" class="admin-search-input" style="margin-bottom:8px;width:100%;" placeholder="Buscar por nombre (ej: CHATGPT, CANVA, PARAMOUNT)..." />
+                <div id="funnelProductsSelector" class="checkbox-grid funnel-selector-scroll"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">⚡ Guardar Embudo y Generar URL</button>
+            </form>
+
+            <!-- LADO DERECHO: VISTA PREVIA EN VIVO -->
+            <div class="funnel-builder-right">
+              <div class="funnel-preview-header">
+                <span class="pill"><span class="live-dot"></span> Vista Previa en Vivo</span>
+                <span id="funnelPreviewUrl" class="preview-url-chip">embudo.html?slug=...</span>
+              </div>
+              <div id="funnelLivePreview" class="funnel-live-preview-canvas">
+                <!-- Se actualiza en tiempo real al elegir productos y opciones -->
+              </div>
+            </div>
+          </div>
+
+          <div class="admin-list-toolbar" style="margin-top:8px;">
+            <h3>Embudos Creados &amp; URLs Personalizadas</h3>
+          </div>
+          <div class="admin-list" id="adminFunnelsList"></div>
+        </div>
+
+        <!-- TAB 4: PAGOS Y WHATSAPP -->
+        <div id="tab-payments" class="admin-tab-content">
+          <form id="paymentsForm" class="admin-form">
+            <h3>Configuración General de la Tienda y Cobros</h3>
+            <div class="form-group">
+              <label for="storeBannerInput">Título Principal del Encabezado *</label>
+              <input type="text" id="storeBannerInput" placeholder="NUESTRO CATÁLOGO PREMIUM" required />
+            </div>
+            <div class="form-row three-col">
+              <div class="form-group">
+                <label for="payWhatsapp">Número de WhatsApp (con código de país, sin +) *</label>
+                <input type="text" id="payWhatsapp" placeholder="Ej: 51987654321" required />
+              </div>
+              <div class="form-group">
+                <label for="payExchangeRate">Tipo de Cambio (1 USD = S/ PEN) *</label>
+                <input type="number" id="payExchangeRate" step="0.01" min="1" value="3.75" required />
+              </div>
+              <div class="form-group">
+                <label for="adminNewPassword">Contraseña del Panel Admin *</label>
+                <input type="text" id="adminNewPassword" placeholder="admin2026" required />
+              </div>
+            </div>
+
+            <div class="payment-admin-block">
+              <h4>1. Yape / Plin (Perú — Soles)</h4>
+              <div class="form-row three-col">
+                <div class="form-group">
+                  <label for="yapeName">Nombre / Titular</label>
+                  <input type="text" id="yapeName" placeholder="Ej: Juan Pérez" />
+                </div>
+                <div class="form-group">
+                  <label for="yapeAccount">Número Yape / Plin</label>
+                  <input type="text" id="yapeAccount" placeholder="Ej: 987 654 321" />
+                </div>
+                <div class="form-group">
+                  <label for="yapeImage">URL Imagen / QR</label>
+                  <input type="url" id="yapeImage" placeholder="https://..." />
+                </div>
+              </div>
+            </div>
+
+            <div class="payment-admin-block">
+              <h4>2. Binance (Internacional — USDT / USD)</h4>
+              <div class="form-row three-col">
+                <div class="form-group">
+                  <label for="binanceName">Nombre / Alias</label>
+                  <input type="text" id="binanceName" placeholder="Ej: NexusPay" />
+                </div>
+                <div class="form-group">
+                  <label for="binanceAccount">Binance ID / Correo</label>
+                  <input type="text" id="binanceAccount" placeholder="Ej: ID 123456789 o correo@..." />
+                </div>
+                <div class="form-group">
+                  <label for="binanceImage">URL Imagen / QR</label>
+                  <input type="url" id="binanceImage" placeholder="https://..." />
+                </div>
+              </div>
+            </div>
+
+            <div class="payment-admin-block">
+              <h4>3. PayPal (Internacional — USD, +5.4% comisión automática)</h4>
+              <div class="form-row three-col">
+                <div class="form-group">
+                  <label for="paypalName">Nombre / Titular</label>
+                  <input type="text" id="paypalName" placeholder="Ej: Juan Pérez" />
+                </div>
+                <div class="form-group">
+                  <label for="paypalAccount">Correo / PayPal.me</label>
+                  <input type="text" id="paypalAccount" placeholder="Ej: pagos@tucorreo.com" />
+                </div>
+                <div class="form-group">
+                  <label for="paypalImage">URL Imagen / Logo</label>
+                  <input type="url" id="paypalImage" placeholder="https://..." />
+                </div>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:fit-content;">Guardar Medios de Pago</button>
+          </form>
+
+          <!-- SINCRONIZACIÓN AUTOMÁTICA CON GITHUB PAGES -->
+          <form id="githubSyncForm" class="admin-form">
+            <h3>🚀 Publicación Automática en GitHub Pages (Sin subir JSON manual)</h3>
+            <p class="modal-sub">Conecta tu repositorio una sola vez. Cada cambio que hagas en productos, referencias, pagos o embudos se publicará automáticamente en tu web para todos tus clientes.</p>
+            <div class="form-row three-col">
+              <div class="form-group">
+                <label for="ghRepo">Repositorio (usuario/nombre-repo)</label>
+                <input type="text" id="ghRepo" placeholder="Ej: miusuario/catalogo-premium" />
+              </div>
+              <div class="form-group">
+                <label for="ghBranch">Rama (branch)</label>
+                <input type="text" id="ghBranch" value="main" placeholder="main" />
+              </div>
+              <div class="form-group">
+                <label for="ghToken">GitHub Token (con permiso Contents: Read/Write)</label>
+                <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxx" />
+              </div>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Guardar y Activar Auto-Publicación</button>
+              <button type="button" id="ghPublishNowBtn" class="btn btn-ghost">Publicar Ahora en GitHub</button>
+            </div>
+            <p id="ghSyncStatus" class="modal-sub" style="margin-top:4px;"></p>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODAL FLOTANTE PARA PROBAR EMBUDO DESDE ADMIN -->
+  <div id="funnelModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="systeme-funnel-panel">
+      <div class="systeme-topbar">
+        <span class="pill pill-hot"><span class="live-dot hot"></span> Vista Previa de Embudo</span>
+        <button id="closeFunnelModalBtn" class="icon-btn" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="funnelModalBody" class="systeme-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="app.js?v=14"></script>
+</body>
+</html>
