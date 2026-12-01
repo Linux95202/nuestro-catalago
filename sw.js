@@ -1,5 +1,5 @@
-const CACHE_NAME = 'nexus-catalog-cache-v14';
-const IMAGE_CACHE = 'nexus-images-cache-v14';
+const CACHE_NAME = 'nexus-catalog-cache-v15';
+const IMAGE_CACHE = 'nexus-images-cache-v15';
 
 const APP_SHELL = [
   './',

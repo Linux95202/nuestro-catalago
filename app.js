@@ -305,7 +305,7 @@ function createRefCard(ref) {
   card.className = 'ref-card';
   card.innerHTML = `
     <div class="ref-image-box">
-      <img src="${ref.url}" alt="${ref.title || 'Referencia'}" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22><rect width=%22100%%22 height=%22100%%22 fill=%22%2318181c%22/><text x=%2250%%22 y=%2250%%22 fill=%22%23a1a1aa%22 font-family=%22sans-serif%22 font-size=%2218%22 text-anchor=%22middle%22>Imagen URL</text></svg>'" />
+      <img src="${ref.url}" alt="${ref.title || 'Referencia'}" loading="lazy" decoding="async" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22400%22><rect width=%22100%%22 height=%22100%%22 fill=%22%2318181c%22/><text x=%2250%%22 y=%2250%%22 fill=%22%23a1a1aa%22 font-family=%22sans-serif%22 font-size=%2218%22 text-anchor=%22middle%22>Imagen URL</text></svg>'" />
       <span class="ref-trust-badge">
         <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
           <path fill="#04150d" d="M12 1.5l2.47 1.66 2.94-.37 1.28 2.68 2.68 1.28-.37 2.94L22.5 12l-1.5 2.31.37 2.94-2.68 1.28-1.28 2.68-2.94-.37L12 22.5l-2.47-1.66-2.94.37-1.28-2.68-2.68-1.28.37-2.94L1.5 12l1.5-2.31-.37-2.94 2.68-1.28 1.28-2.68 2.94.37L12 1.5z"/>
@@ -407,20 +407,20 @@ function renderFeaturedProducts() {
 
   const featuredList = state.products.filter((p) => p.featured);
   const items = featuredList.length ? featuredList : state.products.slice(0, 3);
+  const frag = document.createDocumentFragment();
 
-  items.forEach((prod, idx) => {
+  items.forEach((prod) => {
     const hasPromo = prod.promoPrice !== null && prod.promoPrice !== '' && Number(prod.promoPrice) > 0;
     const finalPrice = hasPromo ? prod.promoPrice : prod.price;
     const linkedFunnel = state.funnels.find((f) => f.triggerProductId === prod.id);
 
     const card = document.createElement('div');
     card.className = 'featured-card';
-    card.style.animationDelay = `${idx * 60}ms`;
     card.innerHTML = `
       <div class="featured-thumb ${linkedFunnel ? 'has-funnel' : ''}" title="${linkedFunnel ? 'Haz clic para ver el embudo de este producto' : ''}">
         ${
           prod.image
-            ? `<img src="${prod.image}" alt="${prod.name}" />`
+            ? `<img src="${prod.image}" alt="${prod.name}" loading="lazy" decoding="async" />`
             : `<span class="product-fallback-icon">${getCategoryIcon(prod.category)}</span>`
         }
         <div class="featured-badges">
@@ -459,8 +459,10 @@ function renderFeaturedProducts() {
       openCheckout(prod.name, finalPrice);
     });
 
-    grid.appendChild(card);
+    frag.appendChild(card);
   });
+
+  grid.appendChild(frag);
 }
 
 function formatCountdown(ms) {
@@ -474,6 +476,7 @@ function formatCountdown(ms) {
 
 function tickCountdowns() {
   const timers = document.querySelectorAll('.countdown-timer');
+  if (!timers.length) return;
   timers.forEach((el) => {
     let expires = Number(el.dataset.expires);
     const durationMins = Math.max(1, Number(el.dataset.durationMinutes) || 15);
@@ -527,13 +530,22 @@ function shuffleProductsForStore() {
 }
 
 function rotateProductsStep() {
+  if (document.hidden || document.documentElement.classList.contains('funnel-mode')) return;
   if (catalogSearchQuery.trim() !== '') return;
   if (rotatedProductOrder.length <= 1) return;
-  // Rota los primeros 4 productos al final para mostrar todo el catálogo progresivamente
   const shiftCount = Math.min(4, rotatedProductOrder.length - 1);
   const moved = rotatedProductOrder.splice(0, shiftCount);
   rotatedProductOrder.push(...moved);
-  renderProducts();
+
+  const grid = document.getElementById('productsGrid');
+  if (!grid || grid.children.length <= shiftCount) return;
+
+  // Mueve nodos existentes sin destruir ni re-parsear las 43 tarjetas (cero tirones)
+  const frag = document.createDocumentFragment();
+  for (let i = 0; i < shiftCount; i++) {
+    if (grid.firstElementChild) frag.appendChild(grid.firstElementChild);
+  }
+  grid.appendChild(frag);
 }
 
 function renderProducts() {
@@ -567,7 +579,9 @@ function renderProducts() {
     return;
   }
 
-  filtered.forEach((prod, idx) => {
+  const frag = document.createDocumentFragment();
+
+  filtered.forEach((prod) => {
     const hasPromo = prod.promoPrice !== null && prod.promoPrice !== '' && Number(prod.promoPrice) > 0;
     const finalPrice = hasPromo ? prod.promoPrice : prod.price;
     const linkedFunnel = state.funnels.find((f) => f.triggerProductId === prod.id);
@@ -575,12 +589,11 @@ function renderProducts() {
 
     const card = document.createElement('div');
     card.className = 'product-card';
-    card.style.animationDelay = `${Math.min(idx * 30, 360)}ms`;
     card.innerHTML = `
       <div class="product-thumb ${linkedFunnel ? 'has-funnel' : ''}" title="${linkedFunnel ? 'Haz clic para ver el embudo de este producto' : ''}">
         ${
           prod.image
-            ? `<img src="${prod.image}" alt="${prod.name}" />`
+            ? `<img src="${prod.image}" alt="${prod.name}" loading="lazy" decoding="async" />`
             : `<span class="product-fallback-icon">${getCategoryIcon(prod.category)}</span>`
         }
         <span class="product-cat ${catClass}">${prod.category}</span>
@@ -617,8 +630,10 @@ function renderProducts() {
       openCheckout(prod.name, finalPrice);
     });
 
-    grid.appendChild(card);
+    frag.appendChild(card);
   });
+
+  grid.appendChild(frag);
 }
 
 /* ==================== 4. PANEL DE ADMINISTRACIÓN ==================== */
@@ -1914,13 +1929,15 @@ document.addEventListener('DOMContentLoaded', async () => {
     startLivePurchaseNotifications(null);
   }
 
-  // Buscador grande en el catálogo principal
+  // Buscador grande en el catálogo principal (con debounce para fluidez al escribir)
   const searchInput = document.getElementById('catalogSearchInput');
   const clearSearchBtn = document.getElementById('clearCatalogSearchBtn');
+  let searchDebounceTimer = null;
   searchInput?.addEventListener('input', (e) => {
     catalogSearchQuery = e.target.value;
     clearSearchBtn?.classList.toggle('hidden', !catalogSearchQuery);
-    renderProducts();
+    clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => renderProducts(), 120);
   });
   clearSearchBtn?.addEventListener('click', () => {
     catalogSearchQuery = '';

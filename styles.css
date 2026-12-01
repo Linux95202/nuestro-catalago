@@ -47,19 +47,23 @@ body {
   50% { transform: translateY(-3px); }
 }
 
-@keyframes shimmerSweep {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
-}
-
 @keyframes cardFadeUp {
   from {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track,
+  .live-dot.hot,
+  .product-card,
+  .featured-card {
+    animation: none !important;
   }
 }
 
@@ -451,6 +455,7 @@ h1, h2 {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 16px;
   overflow: hidden;
+  contain: layout style paint;
   transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
@@ -533,25 +538,17 @@ h1, h2 {
   gap: 20px;
 }
 
-@keyframes featuredGlow {
-  0%, 100% {
-    box-shadow: 0 0 22px rgba(250, 204, 21, 0.18), 0 14px 36px rgba(0, 0, 0, 0.5);
-  }
-  50% {
-    box-shadow: 0 0 32px rgba(0, 255, 135, 0.24), 0 14px 38px rgba(0, 0, 0, 0.55);
-  }
-}
-
 .featured-card {
   background: linear-gradient(165deg, #161822 0%, #0d0f16 100%);
-  border: 1.5px solid rgba(250, 204, 21, 0.58);
+  border: 1.5px solid rgba(250, 204, 21, 0.62);
   border-radius: 18px;
   padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 14px;
-  animation: cardFadeUp 0.45s ease both, featuredGlow 4s ease-in-out infinite;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 0 24px rgba(250, 204, 21, 0.2), 0 14px 34px rgba(0, 0, 0, 0.5);
+  contain: layout style paint;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .featured-card:hover {
@@ -646,8 +643,7 @@ h1, h2 {
 
 .btn-gold-buy {
   width: 100%;
-  background: linear-gradient(110deg, #facc15 0%, #fde047 35%, #fef9c3 50%, #f59e0b 68%, #facc15 100%);
-  background-size: 220% 100%;
+  background: linear-gradient(110deg, #facc15 0%, #fde047 40%, #fef08a 52%, #f59e0b 75%, #facc15 100%);
   color: #09090b;
   font-weight: 800;
   font-size: 0.95rem;
@@ -660,7 +656,6 @@ h1, h2 {
   justify-content: center;
   gap: 8px;
   box-shadow: 0 0 22px rgba(250, 204, 21, 0.55), 0 8px 18px rgba(0, 0, 0, 0.4);
-  animation: shimmerSweep 3.2s linear infinite;
   transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.15s ease;
 }
 
@@ -1020,24 +1015,18 @@ h1, h2 {
   gap: 20px;
 }
 
-@keyframes catalogCardGlow {
-  0%, 100% {
-    box-shadow: 0 0 16px rgba(0, 240, 255, 0.14), 0 12px 30px rgba(0, 0, 0, 0.42);
-  }
-  50% {
-    box-shadow: 0 0 24px rgba(139, 92, 246, 0.22), 0 12px 32px rgba(0, 0, 0, 0.48);
-  }
-}
-
 .product-card {
   background: linear-gradient(165deg, #151824 0%, #0d0f17 100%);
-  border: 1.5px solid rgba(0, 240, 255, 0.34);
+  border: 1.5px solid rgba(0, 240, 255, 0.38);
   border-radius: var(--radius);
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  animation: cardFadeUp 0.4s ease both, catalogCardGlow 4.5s ease-in-out infinite;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 0 18px rgba(0, 240, 255, 0.16), 0 12px 28px rgba(0, 0, 0, 0.42);
+  content-visibility: auto;
+  contain-intrinsic-size: 0 350px;
+  contain: layout style paint;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
 }
 
 .product-card:hover {
@@ -1091,8 +1080,7 @@ h1, h2 {
   position: absolute;
   top: 12px;
   left: 12px;
-  background: rgba(7, 8, 13, 0.86);
-  backdrop-filter: blur(8px);
+  background: rgba(7, 8, 13, 0.92);
   color: #38bdf8;
   font-size: 0.7rem;
   font-weight: 800;
@@ -1157,8 +1145,6 @@ h1, h2 {
 
 .inline-verified-badge {
   flex-shrink: 0;
-  filter: drop-shadow(0 0 6px rgba(24, 119, 242, 0.55));
-  animation: floatGlow 2.6s ease-in-out infinite;
 }
 
 .product-body {
@@ -1205,13 +1191,11 @@ h1, h2 {
 }
 
 .product-card .buy-prod-btn {
-  background: linear-gradient(110deg, #6366f1 0%, #8b5cf6 35%, #38bdf8 50%, #7c3aed 68%, #6366f1 100%);
-  background-size: 220% 100%;
+  background: linear-gradient(110deg, #6366f1 0%, #8b5cf6 40%, #38bdf8 55%, #7c3aed 75%, #6366f1 100%);
   color: #ffffff;
   font-weight: 800;
   border: 1px solid rgba(165, 180, 252, 0.55);
   box-shadow: 0 0 18px rgba(99, 102, 241, 0.55);
-  animation: shimmerSweep 3.5s linear infinite;
 }
 
 .product-card .buy-prod-btn:hover {
@@ -1676,7 +1660,6 @@ html.funnel-mode #hashFunnelView {
   background: rgba(15, 17, 26, 0.92);
   border: 1px solid rgba(255, 255, 255, 0.16);
   overflow: hidden;
-  animation: floatGlow 2.8s ease-in-out infinite;
 }
 
 .product-brand-icon img {
@@ -1793,8 +1776,7 @@ html.funnel-mode #hashFunnelView {
 }
 
 .btn-whatsapp {
-  background: linear-gradient(110deg, #00e676 0%, #25d366 36%, #69f0ae 50%, #16a34a 68%, #00e676 100%);
-  background-size: 220% 100%;
+  background: linear-gradient(110deg, #00e676 0%, #25d366 40%, #69f0ae 52%, #16a34a 75%, #00e676 100%);
   color: #051b0e;
   font-weight: 800;
   padding: 13px 18px;
@@ -1803,7 +1785,6 @@ html.funnel-mode #hashFunnelView {
   border: 1px solid #86efac;
   width: 100%;
   box-shadow: 0 0 26px rgba(37, 211, 102, 0.72), 0 8px 20px rgba(0, 0, 0, 0.45);
-  animation: shimmerSweep 3s linear infinite;
   transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.15s ease;
 }
 
